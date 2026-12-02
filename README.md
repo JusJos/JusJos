@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:1a0a0d,60:6d1f2e,100:c94a3a&height=230&section=header&text=Justin%20Joseph&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=33&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Open%20Source%20Lover&descSize=17&descAlignY=55&descColor=d4a574" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:1a0a0d,60:6d1f2e,100:c94a3a&height=230&section=header&text=Justin%20Joseph&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=33&desc=Software%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Open%20Source%20Lover&descSize=17&descAlignY=55&descColor=d4a574" width="100%" />
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C94A3A&center=true&vCenter=true&multiline=true&repeat=true&width=620&height=100&lines=%F0%9F%91%8B+Hey+there%2C+I'm+Justin!;%F0%9F%9A%80+Building+cool+stuff+with+code;%F0%9F%A4%96+Passionate+about+AI+%26+Web+Dev;%E2%9A%A1+Always+learning+something+new" alt="Typing SVG" /></a>
